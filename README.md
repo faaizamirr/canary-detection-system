@@ -2,14 +2,14 @@
 
 OOP based deceptive cyber defense tool engineered in C++ 
 
-## Features
+## Core Features
 
 * **File & Folder Monitoring**
 * **Network Intrusion Detection**
 * **Real-time Alert Logging**
 * **Multi-component Architecture**
 
-## Tech Stack
+## Technical Implementation
 
 * **Language**: C++ (OOP, Inheritance, Polymorphism)
 * **Networking**: Socket Programming
