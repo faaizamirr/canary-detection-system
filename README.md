@@ -1,6 +1,6 @@
 # Canary Forensic Detection System
 
-A deceptive cyber defense tool built in C++ using OOP.
+OOP based deceptive cyber defense tool engineered in C++ 
 
 ## Features
 
