@@ -6,8 +6,8 @@ OOP based deceptive cyber defense tool engineered in C++
 
 * **File & Folder Monitoring**
 * **Network Intrusion Detection**
-* **Real-time Alert Logging**
-* **Multi-component Architecture**
+* **Immutable Forensic Logging**
+* **Asynchronous Scanning**
 
 ## Technical Implementation
 
